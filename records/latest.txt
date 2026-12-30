@@ -1,3 +1,3 @@
-Record: 214
-Email: sr@denx.de
+Record: 215
+Email: asgard@etersoft.ru
 At: 2026-12-30T16:34:06.285029
